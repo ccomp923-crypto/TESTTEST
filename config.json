@@ -1,0 +1,131 @@
+{
+  "serverName": "theboroughs",
+  "description": "theboroughs roleplay",
+  "discordUrl": "https://discord.gg/theboroughs",
+  "tebexUrl": "",
+
+  "discordCard": {
+    "title": "DISCORD SERVER",
+    "description": "Discord",
+    "url": "https://discord.gg/theboroughs"
+  },
+
+  "team": [
+    {
+      "name": "Veeski",
+      "role": "Owner-Developer",
+      "avatar": "https://cdn.discordapp.com/avatars/1455346526426501352/4dc158bde0e75a5ca92da7e4fdd82527.webp?size=1024"
+    },
+    {
+      "name": "JovoHits",
+      "role": "Owner",
+      "avatar": "https://cdn.discordapp.com/avatars/1397491685495275620/4202828729bbebca1c91e3d6e7746cca.webp?size=1024"
+    },
+    {
+      "name": "6",
+      "role": "Owner",
+      "avatar": "https://cdn.discordapp.com/avatars/1334956383786762368/3f757b091345a1ee84cae387b6089ba8.webp?size=1024"
+    },
+    {
+      "name": "Diablo",
+      "role": "Owner-Developer",
+      "avatar": "https://cdn.discordapp.com/avatars/1324773746086641709/8d26341a3057d02f03beb761f5813d06.webp?size=1024"
+    },
+    {
+      "name": "Liam.J",
+      "role": "Management",
+      "avatar": "https://cdn.discordapp.com/avatars/1113512887068131358/899aa307628d9f3dce1ebfbcc5e4d91a.webp?size=1024"
+    }
+  ],
+
+  "rules": [
+    "Rule #1 No metagaming Don't use out-of-character info to influence your in-character actions.",
+    "Rule #2 No powergaming Don't force actions on others or do unrealistic things your character couldn't do.",
+    "Rule #3 No combat logging Don't log out during active situations like fights or arrests.",
+    "Rule #4 Respect character roles Don't act like a cop, medic, or other role unless your character is one.",
+    "Rule #5 Value your life Don't do reckless things your character wouldn't risk without strong reason."
+  ],
+
+  "gallery": [
+    "https://cdn.discordapp.com/attachments/1248055512411406387/1511121941162098748/Screenshot_2026-06-01_205225.png?ex=6a23eaba&is=6a22993a&hm=7650b3071096b71abe4712be7222181833c962ab6a2a46d019a4811cb95ca9c6&",
+    "https://cdn.discordapp.com/attachments/1248055512411406387/1509928147749965965/Screenshot_2026-05-29_144639.png?ex=6a24302b&is=6a22deab&hm=5f05a2a5f5576f03a11cc3c024edd4535d3006a23b73535a69e27e28339379e2&",
+    "https://cdn.discordapp.com/attachments/1248055512411406387/1509928148416856315/Screenshot_2026-05-29_123050.png?ex=6a24302b&is=6a22deab&hm=d379e24f5364e3291b8ac0776a3abfe54b83328a71d5ca83dc8ded16a3400343&",
+    "https://cdn.discordapp.com/attachments/1248055512411406387/1509112214055817276/Screenshot_2026-05-19_225114.png?ex=6a248405&is=6a233285&hm=df535037cc805358ef40a8872a5a354230a199d5ca177065ece158b72ba98ab6&"
+  ],
+
+  "music": [
+
+        {
+      "title": "One Time",
+      "artist": "Mdot59",
+      "cover": "",
+      "src": "https://cdn.discordapp.com/attachments/1459995237505306830/1530620752250798342/CliptoAIVideoDownloaderMdot59xQuesKartier-OneTimeOfficialVideo.mp4?ex=6a663d28&is=6a64eba8&hm=11499d044cc1b22e14a746e21478981be80c44e90a7380881a9ca6d16a424deb&"
+    },
+
+    
+    {
+      "title": "All Roads",
+      "artist": "TyBando",
+      "cover": "https://cdn.discordapp.com/attachments/1248055512411406387/1512579619314729091/image.png?ex=6a249b0b&is=6a23498b&hm=92c838299a4eb76eefb6c98ca8b652314b2687dea168a1fe4724ff11b856db0c&",
+      "src": "https://cdn.discordapp.com/attachments/1248055512411406387/1512581852911632445/TyBando_-_All_Roads_Official_Music_Vide....mp4?ex=6a249d20&is=6a234ba0&hm=0f3ce991ce49372945b559c4dae7d905d172ddc150ad34078e7aeebd59c3bb3f&"
+    },
+
+    {
+      "title": "Groovy (Shoulder Lean)",
+      "artist": "AdotFrmDaO",
+      "cover": "",
+      "src": "https://cdn.discordapp.com/attachments/1459995237505306830/1530620748878581831/CliptoAIVideoDownloaderAdotFrmDaO-GetGroovyShoulderLeanOfficialVideo.mp4?ex=6a663d28&is=6a64eba8&hm=796dfd1ae61605b5d8d87143e8352035ac6413e65c0551a903605af52483b442&"
+    },
+
+    {
+      "title": "MVP",
+      "artist": "Kay Glizz",
+      "cover": "",
+      "src": "https://cdn.discordapp.com/attachments/1459995237505306830/1530620756696891574/CliptoAIVideoDownloaderKayGlizz-MVPOfficialMusicVideo.mp4?ex=6a663d29&is=6a64eba9&hm=012bbcfa1353d31271ea03fd0e899c9a8c24f970d801ae2bdc70fb6f8ad31649&"
+    },
+
+    {
+      "title": "GlassBreaker",
+      "artist": "FullyChop",
+      "cover": "",
+      "src": "https://cdn.discordapp.com/attachments/1459995237505306830/1530620754859655239/source.mp4?ex=6a663d29&is=6a64eba9&hm=be14de3660f01c0fb6591a22c672a0caf5570b7730a8e7a71cc07c4f85a70f3d&"
+    },
+
+    {
+      "title": "Smiles Turn To Frowns",
+      "artist": "Jodot Kreep x Pop Kreep ",
+      "cover": "",
+      "src": "https://cdn.discordapp.com/attachments/1459995237505306830/1530620743878967296/CliptoAIVideoDownloaderJodotKreepxPopKreep-SmilesTurnToFrownsOfficialMusicVideo.mp4?ex=6a663d26&is=6a64eba6&hm=6bf3c478baec1a5f297a67411110376892131aae1e1076f8989933664c446bd2&"
+    },
+
+    {
+      "title": "Song Title",
+      "artist": "Artist Name",
+      "cover": "Cover Url",
+      "src": "Your Video Url Mp4"
+    },
+
+    {
+      "title": "Song Title",
+      "artist": "Artist Name",
+      "cover": "Cover Url",
+      "src": "Your Video Url Mp4"
+    },
+
+    {
+      "title": "Song Title",
+      "artist": "Artist Name",
+      "cover": "Cover Url",
+      "src": "Your Video Url Mp4"
+    },
+
+    
+
+    {
+      "title": "Song Title",
+      "artist": "Artist Name",
+      "cover": "Cover Url",
+      "src": "Your Video Url Mp4"
+    }
+  ]
+}
